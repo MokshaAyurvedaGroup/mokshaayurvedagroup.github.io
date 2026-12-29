@@ -1,0 +1,7 @@
+/* Integration shell only; original Verde page styling remains in its own files. */
+.moksha-family-return{padding:10px var(--gutter,24px);display:flex;justify-content:space-between;align-items:center;gap:24px;background:#303928;color:#fcfbf7;font:11px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.moksha-family-return a{color:inherit;text-decoration:none;display:inline-block;min-height:26px;padding:4px 0}
+.moksha-family-return a:hover{text-decoration:underline;text-underline-offset:4px}
+.moksha-family-return a:focus-visible{outline:3px solid #d49a62;outline-offset:3px}
+.moksha-family-return nav{display:flex;gap:25px;flex-wrap:wrap}
+@media(max-width:600px){.moksha-family-return{align-items:flex-start;gap:12px;font-size:10px}.moksha-family-return nav{justify-content:flex-end;gap:5px 14px;max-width:215px}}

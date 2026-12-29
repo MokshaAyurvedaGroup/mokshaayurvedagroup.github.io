@@ -1,0 +1,66 @@
+/* Approved olive/orange/gold palette, with the corrected owner-supplied estate mark.
+   Shared by both preview URLs. The PNG is used unchanged. */
+:root{
+  --tea:#505A3E;
+  --deep:#303928;
+  --mist:#ECEDE2;
+  --leaf:#E9EBDF;
+  --chalk:#FCFBF7;
+  --ink:#30372B;
+  --muted:#5F6453;
+  --line:#D6D2C2;
+  --petal:#D49A62;
+  --accent:#9B572E;
+  --accent-deep:#7D4323;
+  --gold:#B9A36B;
+  --stone:#F1EEE6;
+}
+.brand{gap:16px;color:var(--tea)}
+.brand-logo{display:block;width:72px;height:72px;object-fit:contain;flex-shrink:0;background:#fff;border-radius:50%;padding:6px}
+.brand-emblem{display:block;width:100px;height:100px;object-fit:contain;margin:0 auto 26px;background:#fff;border-radius:50%;padding:8px}
+.site-header{background:var(--leaf)}
+.site-header nav .button{background:var(--tea);border-color:var(--tea);color:#fff}
+.site-header nav .button:hover{background:var(--deep);border-color:var(--deep)}
+.button{background:var(--tea);border-color:var(--tea);color:#fff}
+.button:hover{background:var(--deep);border-color:var(--deep)}
+.hero{background:var(--deep)}
+.hero:after{background:linear-gradient(90deg,rgba(32,40,24,.65),rgba(32,40,24,.14) 72%),linear-gradient(0deg,rgba(32,40,24,.43),transparent 40%)}
+.hero-copy p{color:#fffdf5}
+.offerings,.estate-gallery{background:var(--stone)}
+.offering-copy>.offering-tagline{border-left-color:var(--petal)}
+.offerings .offering-copy .offering-detail{color:var(--accent)!important;border-top-color:var(--line)}
+.offerings .button{background:var(--petal);border-color:var(--accent);color:var(--ink)}
+.offerings .button:hover{background:#E0AC79;border-color:var(--accent-deep);color:var(--ink)}
+.section-heading .quiet-label,.booking-intro>.quiet-label{color:var(--accent);font-weight:600}
+.text-link{border-bottom-color:var(--gold)}
+.media figcaption{background:#fcfbf7f5;color:var(--deep)}
+.media figcaption>span{color:var(--muted)}
+.film-frame,.tea-film-wrap,.tea-film,.estate-film{background:var(--deep)}
+.film-frame,.site-footer{color:var(--chalk)}
+.booking-section{background:#fff}
+.booking-desk{border-color:var(--line);box-shadow:0 8px 35px #30392806}
+.booking-tabs [aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent);background:#F5EBDD}
+.field input,.field textarea{background:#fffefa;border-color:#858B74}
+.field input::placeholder,.field textarea::placeholder{color:#686D5D}
+.check-field input{accent-color:var(--tea)}
+.inquiry-review dl>div{border-bottom-color:var(--line)}
+.review-notes{background:var(--stone)}
+.moksha-group{background:var(--mist)}
+.closing{background:var(--leaf)}
+.closing .text-link{color:var(--accent);border-bottom-color:var(--accent)}
+.site-footer{background:var(--deep)}
+.site-footer .brand{color:#fffdf5}
+.site-footer p{color:#E0E2D6}
+.site-footer .footer-note{border-top-color:#ffffff30}
+.site-footer .footer-note p:first-child{color:var(--chalk)}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex="-1"]:focus-visible{outline-color:var(--accent)}
+.site-footer a:focus-visible,.hero a:focus-visible{outline-color:var(--petal)}
+@media(max-width:1000px){.brand-logo{width:62px;height:62px}.brand{gap:12px}}
+@media(max-width:760px){.site-header nav{background:var(--leaf)}.brand-logo{width:54px;height:54px}.brand-emblem{width:84px;height:84px;margin-bottom:22px}.brand{gap:12px}}
+@media(max-width:390px){.brand-logo{width:50px;height:50px}.brand{gap:8px}}
+@media(max-width:360px){.site-header{gap:8px}.site-header .brand>span{font-size:22px}.site-header .brand small{font-size:10px}.site-header .brand-logo{width:44px;height:44px}.menu-toggle{gap:6px;padding:9px 8px}}
+
+/* Keep the wider estate mark entirely inside its white backing. */
+@media(max-width:1000px){.brand-logo{padding:5px}}
+@media(max-width:760px){.brand-logo{padding:4px}.brand-emblem{padding:7px}}
+@media(max-width:360px){.site-header .brand-logo{padding:3px}}

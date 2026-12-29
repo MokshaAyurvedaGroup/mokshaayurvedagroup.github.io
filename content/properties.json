@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "villa",
+    "name": "Moksha Villa",
+    "logo": "villa-logo.png",
+    "logo_width": 370,
+    "logo_height": 316,
+    "focus": "Ayurvedic treatment & extended stays",
+    "headline": "Make room for care.",
+    "intro": "An extended stay in Sri Lanka, centered on Ayurvedic treatment through the clinic. Begin with a conversation about your care plans and accommodation needs.",
+    "short": "Explore lodging for a longer stay while arranging Ayurvedic treatment through the clinic.",
+    "care_title": "Time to plan your treatment stay.",
+    "care_intro": "If you are considering travel for Ayurvedic treatment, start by discussing the clinic's services and the stay you have in mind. Treatment arrangements and accommodation need confirmation before your plans can be finalized.",
+    "stay_title": "A place in your longer journey.",
+    "stay_intro": "Share your preferred dates, intended length of stay, and whether someone will be travelling with you. The property can then review your lodging inquiry alongside the arrangements you need to discuss with the clinic.",
+    "accent": "olive"
+  },
+  {
+    "slug": "paradise",
+    "name": "Moksha Paradise",
+    "logo": "paradise-logo.png",
+    "logo_width": 332,
+    "logo_height": 308,
+    "focus": "Ayurvedic treatment & extended stays",
+    "headline": "Give your journey time.",
+    "intro": "Plan a longer stay around Ayurvedic treatment in Sri Lanka. Ask about the clinic, explore your lodging needs, and give each part of the journey the attention it deserves.",
+    "short": "Begin planning an extended treatment stay, with questions for the clinic and the property considered together.",
+    "care_title": "Begin with the right conversation.",
+    "care_intro": "A treatment journey begins with questions: which services the clinic offers, how a consultation is arranged, and what the proposed stay would involve. These details need the clinic's confirmation rather than an instant online booking.",
+    "stay_title": "A longer stay, thoughtfully considered.",
+    "stay_intro": "Tell us about your preferred timing and accommodation requirements. An inquiry gives the property a starting point for discussing your stay while clinical questions are referred to the clinic.",
+    "accent": "amber"
+  },
+  {
+    "slug": "echo",
+    "name": "Echo Moksha",
+    "logo": "echo-logo.png",
+    "logo_width": 358,
+    "logo_height": 308,
+    "focus": "Ayurvedic treatment & extended stays",
+    "headline": "A stay with purpose.",
+    "intro": "Explore extended lodging alongside Ayurvedic treatment through the clinic. Start with your plans, your practical questions, and the time you hope to spend in Sri Lanka.",
+    "short": "Consider a stay focused on Ayurvedic treatment, with room to discuss your lodging and travel plans before confirming.",
+    "care_title": "Care plans deserve a considered start.",
+    "care_intro": "Use your first inquiry to ask about consultation arrangements and how an extended stay could fit around treatment through the clinic. Clinical services, suitability, and any proposed treatment schedule require the clinic's review.",
+    "stay_title": "Plan the practical side of being away.",
+    "stay_intro": "Preferred dates, an approximate stay length, companions, and accommodation questions all help shape an initial lodging inquiry. Your request is a conversation starter, with details and availability to be confirmed.",
+    "accent": "water"
+  }
+]

@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+_site/
+.local/
+node_modules/
+.env
+.env.*
+!.env.example
+verde/*.md
+**/work/
+**/outputs/
+
